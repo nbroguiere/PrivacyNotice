@@ -1,8 +1,3 @@
-Markdown
-# Hear the Band – Support
+To read the privacy notice of **Hear the Band**, [click here](https://nbroguiere.github.io/PrivacyNotice/).
 
-Need help with **Hear the Band**, have a question, or want to report a bug?
-
-**Contact:** hearthebandsupport@gmail.com
-
-Please include your device model and iOS version so we can help you faster.
+If you need help with **Hear the Band**, have a question, or want to report a bug, contact the [developer](hearthebandsupport@gmail.com). Please include your device model and OS version for best results.
